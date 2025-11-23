@@ -1,0 +1,103 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    overflow: hidden;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fondo {
+    width: 400px;
+}
+
+.fondo-violeta {
+    background-color: #9B59B6;
+}
+
+.fondo-celeste {
+    
+    background-color: #3498DB;
+}
+
+.fondo-verde {
+    background-color: #1ABC9C;
+}
+
+.buttons {
+    position: absolute;
+    display: flex;
+    width: min-content;
+    height: min-content;
+}
+
+input {
+    display: none;
+}
+
+.radio-button {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.white-circle {
+    width: 45px;
+    height: 45px;
+    top: 10.2px;
+    background-color: #fff;
+    position: absolute;
+    border-radius: 50%;
+    transition: left 1s;
+}
+
+.cursor-auto {
+    cursor: auto;
+}
+
+.first-circle {
+    left: 10.5px;
+}
+
+.second-circle {
+    left: 75.8px;
+}
+
+.third-circle {
+    left: 141.1px;
+}
+
+.container-fondos {
+    display: flex;
+    width: 1200;
+    height: 100%;
+    position: absolute;
+    transition: left 1s;
+}   
+
+.first-background {
+    left: 0;
+}
+
+.second-background {
+    left: -400px;
+}
+
+.third-background {
+    left: -800px;
+}

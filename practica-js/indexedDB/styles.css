@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui;
+    color: #fff;
+}
+
+body {
+    background-color: #333;
+    display: grid;
+    place-content: center;
+    height: 100vh;
+    margin: auto;
+    text-align: center;
+    overflow: hidden;
+}
+
+.indexdb-controls {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    border-radius: 40px;
+    height: 500px;
+    border: 2px solid #fff;
+    box-shadow: 15px 15px 35px rgba(0, 0, 0, 0.52);
+    gap:20px;
+}
+
+.controls {
+    width: 100%;
+    height: 200px;
+}
+
+.background {
+    position: absolute;
+    width: 400px;
+    height: 500px;
+    border-radius: 40px;
+    background: linear-gradient(-200deg,rgba(235, 129, 15, 0.400),rgba(18, 186, 242, 0.400));
+    filter: blur(10px);
+    z-index: -1;
+}
+
+.input {
+    padding: 5px;
+    font-size: 20px;
+    outline: none;
+    width: 100%;
+    height: 40px;
+    background-color: #0000002e;
+}
+
+.button {
+    font-size: 18px;
+    cursor: pointer;
+    width: 70%;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.271);
+}
+
+.button:active {
+    filter: brightness(0.8);
+}
+
+.text-area {
+    font-size: 16px;
+    resize: none;
+    height: 80%;
+}
+
+.title {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 0;
+    text-transform: uppercase;
+    font-size: 33px;
+    align-self: flex-start;
+    margin-top: 30px;
+    text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.573);
+}
+
+.control-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 70%;
+    height: 40%;
+    margin: auto;
+}
+
+.del-button {
+    background-color: rgb(213, 74, 74);
+}
+
+.edit-button {
+    background-color: rgb(193, 142, 41);
+}
+
+.add-button {
+    background-color: rgb(70, 149, 69);
+}
+
+.show-button {
+    margin-top: 15px;
+    width:40%;
+    height: 25%;
+    background-color: rgb(83, 143, 159);
+}
+
+.input-number-1 {
+    width: 38%;
+}
+
+.input-number-2 {
+    width: 30%;
+}
+
+.delete-container {
+    width: 50%;
+}
+
+.edit-container {
+    width: 80%;
+    gap: 20px;
+}
+
+.db {
+    font-size: 40px;
+    color: #48e
+}
+
+.alert {
+    position: absolute;
+    left: 810px;
+    bottom: -70px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid rgb(126, 126, 126);
+    background-color: rgb(46, 46, 46);
+    display: flex;
+    align-items: center;
+    transition: bottom .6s;
+    z-index: 150;
+}
+
+.material-icons {
+    margin-left: 5px;
+    font-size: 35px;
+}
+
+.icon-add {
+    color: rgb(31, 147, 31)
+}
+
+.icon-del {
+    color: rgb(226, 78, 29)
+}
+
+.icon-edit {
+    color: rgb(234, 176, 50)
+}
+
+.icon-show {
+    color: rgb(77, 177, 164)
+}
+
+.show-alert {
+    bottom: 80px;
+}
+
+.warning {
+    border: 2px solid rgb(229, 163, 8);
+}
+
+.show-datos {
+    position: absolute;
+    top: -95px;
+    left: 50px;
+    width: 700px;
+    opacity: 0;
+    height: 700px;
+    background-color: rgb(140, 137, 137);
+}

@@ -1,0 +1,175 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: #2C3E50;
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+}
+
+.circle {
+    display: grid;
+    place-content: center;
+    color: white;
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    transform: scale(1);
+    background-color: #354A5F;
+    transition: transform .7s;
+}
+
+.circles-container {
+    display: grid;
+    place-content: center;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.circle-border {
+    box-sizing: border-box;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    transform: scale(1);
+    border: #354A5F solid 5px;
+    transition: transform .7s;
+}
+
+.button {
+    position: relative;
+    width: 100%;
+    cursor: pointer;
+    color: #565555;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    font-size: 17px;
+    z-index: 100;
+    user-select: none;
+}
+
+.button:hover {
+    color: #ffffff;
+    background-color: rgb(79, 149, 247);
+}
+
+.button:active {
+    transform: scale(0.9);
+}
+
+.button-container {
+    width: 210px;
+}
+
+.desaparecer-circle {
+    animation: desaparecer-circle 1.5s both;
+}
+
+.desaparecer-border {
+    animation: desaparecer-border 1.5s both;
+}
+
+@keyframes desaparecer-circle {
+    30% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(0);
+    }
+}
+
+@keyframes desaparecer-border {
+    15% {
+        transform: scale(1.08);
+    }
+    20% {
+        transform: scale(1.06);
+    }
+    32% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(0);
+    }
+}
+
+.mail {
+    font-size: 90px;
+}
+
+.change-mail-color {
+    animation: change-mail-color 1s both; 
+}
+
+@keyframes change-mail-color {
+    to {
+        color: rgb(79, 149, 247);
+    }
+}
+
+.send {
+    position: absolute;
+    bottom: -87px;
+    left: 66px;
+    font-size: 70px;
+    transform: rotate(-90deg);
+    opacity: 1;
+    color: rgb(79, 149, 247);
+    opacity: 0;
+    z-index: -1;
+    user-select: none;
+}
+
+.send-mail {
+    animation: send-mail .5s both;
+}
+
+@keyframes send-mail {
+    20%{
+        opacity: 1;
+    }
+    100% {
+        bottom: 65px;
+    }
+}
+
+.check {
+    position: absolute;
+    font-size: 80px;
+    color: rgb(129, 205, 120);
+    left: 160px;
+    top: 123px;
+    opacity: 0;
+}
+
+.show-check {
+    animation: show-check 1s both;
+}
+
+@keyframes show-check {
+    to {
+        opacity: 1;
+    }
+}

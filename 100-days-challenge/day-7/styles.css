@@ -1,0 +1,210 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-color: #264057;
+    color: #333;
+    font-family: 'system-ui';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.nav-bar {
+    height: 260px;
+    width: 250px;
+    background-color: #43627D;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 4px;
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    transition: right .5s;
+}
+
+.move-right {
+    right: 50px;
+}
+
+.button {
+    display: flex;
+    align-items: end;
+    text-align: left;
+    padding: 16px 10px; 
+    background-color: transparent;
+    border: none;
+    color: #93B2CD;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover {
+    background-color: #395267;
+    color: white;
+    cursor: pointer;
+}
+
+.material-icons {
+    font-size: 16px;
+    margin-right: 6px;
+    margin-left: 4px;
+}
+
+.notifications-menu {
+    height: 300px;
+    width: 300px;
+    border-radius: 4px;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    left: 0;
+    transition: left .5s;
+}
+
+.header {
+    color: #ffffff;
+    width: 100%;
+    height: 20%;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    background-color: #5F98CD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.header-icons {
+    font-size: 30px;
+    color: #B2DAFF;
+    background-color: transparent;
+    border: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.header-icons:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.line {
+    height: 100%;
+    width: 5px;
+    background-color: #EBEBEB;
+    position: absolute;
+    left: 28px;
+    z-index: 10;
+}
+
+.user-notification {
+    position: relative;
+    padding: 0;
+    margin-bottom: 24px;
+    font-size: 15px;
+    width: 100%;
+    margin-left: 25px;
+    display: flex;
+    z-index: 20;
+    flex-direction: column;
+}
+
+.notification-1 {
+    animation: aparecer 1s backwards;
+}
+
+.notification-2 {
+    animation: aparecer 1s 0.3s backwards;
+}
+
+.notification-3 {
+    animation: aparecer 1s 0.6s backwards;
+}
+
+@keyframes aparecer {
+    0% {
+        top: 80px;
+        opacity: 0;
+    }
+    100% {
+        top: 0;
+        opacity: 1;
+    }
+}
+
+.user-notification:hover .time, .user-notification:hover .username {
+    color: #5F98CD;
+    cursor: pointer;
+}
+
+.notifications {
+    padding: 20px;
+}
+
+.circle {
+    font-size: 13px;
+    position: absolute;
+    z-index: 20;
+    background-color: #ffffff;
+    padding: 1px;
+    font-weight: 600;
+    color: #86b5e2;
+    left: -26px;
+}
+
+.time {
+    font-size: 11px;
+    color: rgba(0, 0, 0, 0.68);
+}
+
+.username {
+    font-weight: 500;
+    width: 85%;
+    color: rgba(0, 0, 0, 0.708);
+}
+
+.type-notification {
+    width: 40%;
+    font-weight: 400;
+}
+
+.move-left {
+    left: 140px;
+}
+
+.search-bar {
+    padding: 8px 33px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    position: absolute;
+    right: 43px;
+    color: rgb(107, 106, 106);
+    font-size: 13px;
+    opacity: 0;
+    transition: right 0.3s, opacity 0.3s;
+    pointer-events: none;
+}
+
+.show-search-bar {
+    right: 61px;
+    opacity: 1;
+    pointer-events:all;
+}
+
+.show {
+    z-index: -10;
+}

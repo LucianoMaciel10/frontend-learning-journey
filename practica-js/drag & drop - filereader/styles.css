@@ -1,0 +1,46 @@
+.zona {
+    position: relative;
+    border: 3px dashed rgb(130, 124, 124);
+    height: 150px;
+    margin-top: 20px;
+    display: grid;
+    place-content: center;
+    font-size: 15px;
+    font-family: system-ui;
+    letter-spacing: 2px;
+    z-index: 100;
+}
+
+.zona-carga {
+    position: absolute;
+    width:0;
+    height: 150px;
+    background-color: rgb(101, 226, 97);
+    z-index: -1;
+}
+
+.style-zona {
+    background-color: rgb(201, 204, 205);
+    filter: blur(1px);
+    border: 3px dashed rgb(0, 0, 0);
+}
+
+.resultado {
+    margin-top: 20px;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+}
+
+img {
+    width: 300px;
+}
+
+video {
+    width: 700px;
+}
+
+.container-zona {
+    margin: auto;
+    width: 500px;
+}

@@ -1,0 +1,80 @@
+body {
+    background-color: #333;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.contador {
+    
+    width: 120px;
+    border-radius: 10px;
+    height: 50px;
+    display: grid;
+    font-size: 35px;
+    letter-spacing: 4px;
+    place-content: center;
+    color: #478BB8;
+    background-color: #fff;
+    box-shadow: 5px 5px 15px;
+}
+
+.container-icons {
+    display: grid;
+    place-content: center;
+}
+
+.play-icon {
+    clip-path: polygon(100% 50%, 0 0, 0 100%);
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: transform .5s, opacity .5s;
+    user-select: none;
+}
+
+.out-animation {
+    transform: scale(0);
+    opacity: 0;
+}
+
+.material-icons {
+    position: absolute;
+    color: #fff;
+    font-size: 35px;
+    bottom: 150px;
+    left: 180px;
+    transform: scale(0);
+    transition: transform .5s, opacity .5s;
+    cursor: pointer;
+    opacity: 0;
+    user-select: none;
+}
+
+.in-animation {
+    opacity: 1;
+    transform: scale(1);
+}

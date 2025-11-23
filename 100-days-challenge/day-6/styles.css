@@ -1,0 +1,157 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: linear-gradient(45deg, #EEBD6C, #CA7C4E);
+    color: #333;
+    font-family: 'system-ui';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.profile {
+    color:#786450;
+    font-size: 10px;
+    background-color: #FFFFFF;
+    width: 300px;
+    height: 290px;
+    border-radius: 4px;
+    box-shadow: 12px 12px 15px rgba(0, 0, 0, 0.289);
+    display: grid;
+    gap: 0.8px;
+    grid-template-areas: 
+        "avatar posts"
+        "avatar likes"
+        "avatar follows";
+}
+
+.posts, .follows, .likes {
+    background-color: #F5E8DF;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    transition: background-color 0.8s;
+}   
+
+.posts:hover, .follows:hover, .likes:hover {
+    background-color: #dfcfc3;
+    cursor: pointer;
+}
+
+.profile-img {
+    width: 70px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 2px;
+}
+
+.profile-img:hover {
+    transform: rotate(360deg);
+}
+
+.number {
+    font-size: 16px;
+    color: #756050;
+    font-weight: 600;
+}
+
+.name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #756050;
+}
+
+.avatar {
+    grid-area: avatar;
+    display: grid;
+    place-content: center;
+    text-align: center;
+}
+
+.likes {
+    grid-area: likes;
+}
+
+.posts {
+    grid-area: posts;
+}
+
+.follows {
+    grid-area: follows;
+}
+
+.button {
+    padding: 7px 30px;
+    border-radius: 14px;
+    outline: none;  
+    font-size: 12px;
+    background-color: #FFFFFF;
+    border: 1px solid #756050;
+    color: #756050;
+    font-weight: 600;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #846f5e;
+    color: #FFFFFF;
+}
+
+.follow-button {
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+.message-button {
+    margin-bottom: 30px;
+}
+
+.img-borde-1 {
+    padding: 40px;
+    border-width: 1px;
+	border-style: solid;
+    border-color: #846f5e transparent #846f5e #846f5e;
+    border-radius: 50%;
+    top: 20px;
+    left: 53px;
+    position: absolute;
+    transition: transform 2s ease-in-out;
+}
+
+.img-borde-2 {
+    padding: 37px;
+    border-width: 1px;
+	border-style: solid;
+    border-color: #846f5e #846f5e #846f5e transparent;
+    border-radius: 50%;
+    top: 23px;
+    left: 56px;
+    position: absolute;
+    transition: transform 2s ease-in-out;
+}
+
+.container-img:hover {
+    cursor: pointer;
+}
+
+.container-img:hover .img-borde-2 {
+    transform: rotate(-360deg);
+}
+
+.container-img:hover .img-borde-1 {
+    transform: rotate(360deg);
+}

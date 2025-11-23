@@ -1,0 +1,50 @@
+body {
+    background-color: #222;
+    margin: 0;
+    height: 200vh;
+}
+
+div {
+    box-sizing: border-box;
+}
+
+.container {
+    border: 3px solid #48e;
+    background-color: white;
+    padding: 4px;
+    border-radius: 39px;
+    animation: cambiar-color-borde both linear;
+    animation-timeline: scroll();
+    position: fixed;
+    width: 100%;
+}
+
+.barra {
+    padding: 40px;
+    border-radius: 30px;
+    background-color: #48e;
+    width: 10%;
+    animation: llenar-barra both linear;
+    animation-timeline: scroll();
+}
+
+.barra:active {
+    animation-play-state: paused;
+}
+
+.container:has(.barra:active) {
+    animation-play-state: paused;
+}
+
+@keyframes llenar-barra {
+    to {
+        width: 100%;
+        background-color: red;
+    }
+}
+
+@keyframes cambiar-color-borde {
+    to {
+        border: red solid 3px;
+    }
+}

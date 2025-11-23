@@ -1,0 +1,29 @@
+td, th {
+    text-align: center;
+    padding: 12px;
+    background-color: rgb(233, 165, 165);
+    box-shadow: 2px 2px 5px 1px;
+}
+
+th {
+    background-color: rgb(192, 134, 134);
+}
+
+td {
+    color: rgb(64, 64, 64);
+}
+
+table {
+    border-spacing: 4px;
+    min-width: 900px;
+    min-height: 280px;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin: auto;
+    margin-top: 100px;
+}
+
+body {
+    background: linear-gradient(rgb(247, 172, 172),rgb(230, 200, 200));
+    height: 940px;
+}

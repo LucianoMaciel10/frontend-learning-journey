@@ -1,0 +1,305 @@
+@import url("https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    text-transform: capitalize;
+}
+
+html body {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    place-content: center;
+    background-color: rgb(223, 235, 241);
+}
+
+.section-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    min-width: 35vw;
+    max-width: 60vw;
+    height: max-content;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.200);
+    transition: box-shadow .5s;
+}
+
+.section-center:hover {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.400);
+}
+
+.grocery-form .alert {
+    width: 90%;
+    padding: 0;
+    border-radius: 0%;
+    letter-spacing: 4px;
+    margin: auto;
+    color: #000;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-size: .8vw;
+    margin-bottom: 10px;
+    visibility: hidden;
+}
+
+.alert p {
+    margin: 0;
+}
+
+.grocery-form h3 {
+    font-weight: 900;
+    letter-spacing: 4px;
+    font-size: 2vw;
+    margin-bottom: 20px;
+}
+
+.grocery-form .form-control {
+    border: none;
+    width: 90%;
+    margin: auto;
+    border-radius: 0;
+    padding: 0;
+    display: flex;
+}
+
+.form-control input {
+    width: 82%;
+    border: none;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    outline-color: rgb(179, 205, 254);
+    text-transform: none;
+    padding: 8px 20px;
+    background-color: rgb(234, 234, 234);
+}
+
+input::placeholder {
+    font-size: 1vw;
+}
+
+.submit-btn {
+    padding: 8px 0;
+    width: 17%;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-size: 1vw;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border: none;
+    background-color: rgb(179, 205, 254);
+}
+
+.submit-btn:hover {
+    background: rgb(157, 189, 249);
+    color: #fff;
+}
+
+.grocery-container {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 0;
+    gap: 10px;
+}
+
+.grocery-item {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 10px 20px;
+    justify-content: space-between;
+}
+
+.grocery-item:hover {
+    background-color: rgb(233, 240, 246);
+}
+
+.clear-btn {
+    border: none;
+    color: rgb(243, 50, 50);
+    text-transform:capitalize;
+    font-size: 1vw;
+    letter-spacing: 4px;
+    width: max-content;
+    margin: auto;
+    background-color: transparent;
+    margin-bottom: 10px;
+    visibility: hidden;
+}
+
+.show-btn {
+    visibility: visible;
+}
+
+.clear-btn:hover {
+    color: rgb(169, 34, 34);
+}
+
+.title {
+    font-size: 1vw;
+    letter-spacing: 2px;
+    margin: 0;
+    text-transform: none;
+}
+
+.edit-btn, .delete-btn {
+    border: none;
+    transform: scale(1.5);
+    background-color: transparent;
+}
+
+svg {
+    width: 1vw;
+    height: 1vw;
+}
+
+.edit-btn {
+    color: rgb(87, 168, 75);
+}
+
+.delete-btn {
+    color: rgb(243, 50, 50);
+}
+
+.btn-container {
+    display: flex;
+    gap: 20px;
+}
+
+.green-alert {
+    background-color: rgba(159, 227, 159, 0.517);
+}
+
+.red-alert {
+    background-color: rgba(227, 159, 159, 0.517);
+}
+
+.dissappear {
+    animation: dissappear 1.5s both;
+}
+
+@keyframes dissappear {
+    0% {
+        visibility: visible;
+    }
+    100% {
+        visibility: hidden;
+    }
+}
+
+@media (max-width:1500px) {
+    .grocery-form .alert {
+        font-size: 1vw;
+    }
+
+    .grocery-form h3 {
+        font-size: 2.5vw;
+    }
+
+    input::placeholder {
+        font-size: 1.2vw;
+    }
+    
+    .submit-btn {
+        font-size: 1.2vw;
+        width: 20%;
+    }
+
+    .clear-btn {
+        font-size: 1.5vw;
+    }
+
+    .title {
+        font-size: 1.5vw;
+    }
+
+    svg {
+        width: 1.3vw;
+        height: 1.3vw;
+    }
+
+    .section-center {
+        min-width: 45vw;
+    }
+}
+
+@media (max-width:1100px) {
+    .grocery-form .alert {
+        font-size: 1.3vw;
+    }
+
+    .grocery-form h3 {
+        font-size: 3.2vw;
+    }
+
+    input::placeholder {
+        font-size: 1.5vw;
+    }
+    
+    .submit-btn {
+        font-size: 1.6vw;
+        width: 22%;
+    }
+
+    .clear-btn {
+        font-size: 1.8vw;
+    }
+
+    .title {
+        font-size: 1.8vw;
+    }
+
+    svg {
+        width: 1.5vw;
+        height: 1.5vw;
+    }
+
+    .section-center {
+        min-width: 55vw;
+    }
+}
+
+@media (max-width:850px) {
+    .grocery-form .alert {
+        font-size: 1.7vw;
+    }
+
+    .grocery-form h3 {
+        font-size: 4vw;
+    }
+
+    input::placeholder {
+        font-size: 2vw;
+    }
+    
+    .submit-btn {
+        font-size: 2.1vw;
+    }
+
+    .clear-btn {
+        font-size: 2.4vw;
+    }
+
+    .title {
+        font-size: 2.4vw;
+    }
+
+    svg {
+        width: 2vw;
+        height: 2vw;
+    }
+
+    .section-center {
+        min-width: 70vw;
+        max-width: 75vw
+    }
+}

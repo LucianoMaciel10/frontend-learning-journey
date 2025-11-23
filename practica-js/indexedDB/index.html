@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndexedBD</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="indexdb-controls">
+      <div class="background"></div>
+      <h1 class="title">Indexed<span class="db">DB</span> Controls</h1>
+      <div class="controls">
+        <form class="control-container">
+          <input class="input" type="text" id="add" required>
+          <button class="button add-button">Añadir</button>
+        </form>
+        <form class="control-container edit-container">
+          <input class="input input-number-1" type="number" id="number-edit"
+          required>
+          <input class="input edit-input" type="text"  id="edit" required>
+          <button class="button edit-button">Modificar</button>
+        </form>
+        <form class="control-container delete-container">
+          <input class="input input-number-2" type="number" id="delete" required>
+          <button class="button del-button">Eliminar</button>
+        </form>
+        <button class="button show-button">Mostrar datos</button>
+      </div>
+    </div>
+    <div class="alert"></span></div>
+    <div class="nombres"></div>
+  <script src="script.js"></script>
+  </body>
+</html>

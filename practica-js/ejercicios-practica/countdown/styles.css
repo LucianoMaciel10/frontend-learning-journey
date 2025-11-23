@@ -1,0 +1,198 @@
+@import url("https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    text-transform: capitalize;
+}
+
+html, body {
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.section-center {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    height: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 40px;
+    width: 80%;
+    height: min-content;
+}
+
+.gitf-img {
+    width: 45%;
+    height: 80%;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gift-info {
+    width: 55%;
+    padding: 30px;
+}
+
+.gift-info h3 {
+    text-transform: uppercase;
+    font-size: 2vw;
+    letter-spacing: 4px;
+    color: rgb(42, 105, 157);
+    font-weight: 800;
+}
+
+.giveaway {
+    font-weight: 900;
+    font-size: 1vw;
+    letter-spacing: 4px;
+}
+
+p {
+    padding: 20px 50px 20px 0;
+    font-size: 1vw;
+    text-wrap: pretty;
+    color: rgb(133, 132, 132);
+}
+
+.deadline {
+    display: flex;
+    gap: 20px;
+}
+
+.deadline-format {
+    background-color: #152534;
+    color: #fff;
+    display: grid;
+    place-content: center;
+    width: 6vw;
+    height: 6vw;
+    text-align: center;
+}
+
+span {
+    text-transform: uppercase;
+    font-size: 1vw;
+    letter-spacing: 2px;
+}
+
+.days, .hours, .mins, .secs {
+    font-size: 2vw;
+    font-weight: 900;
+}
+
+.deadline-format div {
+    display: grid;
+    place-content: center;
+}
+
+@media (max-width:1510px) {
+    .section-center {
+        flex-direction: column;
+        top: 50%;
+        left: 50%;
+        height: 80%;
+        width: 60%;
+        transform: translate(-50%, -50%);
+    }
+
+    .gitf-img {
+        width: 100%;
+        height: 60%;
+    }
+
+    p {
+        font-size: 1.3vw;
+        padding: 20px 0;
+    }
+
+    .gift-info {
+        width: 100%;
+        padding: 0;
+    }
+
+    .gift-info h3 {
+        font-size: 2.3vw;
+    }
+
+    .giveaway {
+        font-size: 1.3vw;
+    }
+}
+
+@media (max-width:1200px) {
+    .gitf-img {
+        width: 100%;
+        height: 50%;
+    }
+}
+
+@media (max-width:1000px) {
+    .section-center {
+        width: 80%;
+    }
+
+    p {
+        font-size: 2vw;
+    }
+
+    .gift-info h3 {
+        font-size: 3vw;
+    }
+
+    .giveaway {
+        font-size: 2vw;
+    }
+
+    .deadline-format {
+        width: 9vw;
+        height: 9vw;
+    }
+
+    span {
+        font-size: 1.5vw;
+    }
+    
+    .days, .hours, .mins, .secs {
+        font-size: 3.5vw;
+    }
+}
+
+@media (max-width:700px) {
+    p {
+        font-size: 2.4vw;
+    }
+
+    .gift-info h3 {
+        font-size: 4.3vw;
+    }
+
+    .giveaway {
+        font-size: 2.3vw;
+    }
+
+    .deadline-format {
+        width: 11vw;
+        height: 11vw;
+    }
+
+    span {
+        font-size: 2vw;
+    }
+    
+    .days, .hours, .mins, .secs {
+        font-size: 4vw;
+    }
+}
+
+.expired {
+    color: #f73333;
+}

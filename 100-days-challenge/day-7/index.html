@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 7</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="frame">
+      <div class="center">
+        <nav class="nav-bar" id="navBar">
+          <button class="button"><span class="material-icons">dashboard</span>Dashboard</button>
+          <button class="button"><span class="material-icons">person</span>Profile</button>
+          <button class="button"><span class="material-icons">notifications</span>Notifications</button>
+          <button class="button"><span class="material-icons">forum</span>Messages</button>
+          <button class="button"><span class="material-icons">settings</span>Settings</button>
+        </nav>
+        <div class="notifications-menu" id="notificationsMenu">
+          <header class="header">
+            <button class="material-icons header-icons" id="menuButton">menu</button><span id="titleNotifications">Notifications</span>
+            <input placeholder="Search..." class="search-bar" id="searchBar"></input>
+            <button class="material-icons header-icons search-icon" id="searchButton">search</button>
+          </header>
+          <div class="line"></div>
+          <div class="notifications">
+            <div class="user-notification notification-1">
+              <span class="material-icons circle">radio_button_unchecked</span>
+              <span class="time">9:24 AM</span>
+              <span class="username">John Walker <span class="type-notification">posted a photo on your wall.</span></span> 
+            </div>
+            <div class="user-notification notification-2">
+              <span class="material-icons circle">radio_button_unchecked</span>
+              <span class="time">8:19 AM</span>
+              <span class="username">Alice Parker <span class="type-notification">commented your last post.</span></span>
+            </div>
+            <div class="user-notification notification-3">
+              <span class="material-icons circle">radio_button_unchecked</span>
+              <span class="time">Yesterday</span>
+              <span class="username">Luke Wayne <span class="type-notification">added you as friend.</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

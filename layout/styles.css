@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    background-color: #e6e6e6fe;
+    font-family: sans-serif;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.list-link {
+    padding: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.flex-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+nav, main, aside {
+    background-color: #fff;
+    padding: 20px;
+    line-height: 20px;
+    font-size: 17px;
+}
+
+nav, aside {
+    position: sticky;
+    top: 0;
+}
+
+header {
+    background-color: #48e;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    max-width: 200px;
+    min-width: 100px;
+    height: min-content;
+    text-align: center;
+}
+
+main {
+    max-width: 600px;
+    min-width: 300px;
+    height: min-content;
+}
+
+.titulo {
+    margin-top: 10px
+}
+
+.subtitulo {
+    margin-top: 10px
+}
+
+aside {
+    max-width: 400px;
+    min-width: 300px;
+    height: min-content;
+}
+
+footer {
+    padding: 20px;
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+/*Primer media query que aplico (esto es un comentario en CSS)*/
+@media screen and (max-width: 1200px) {
+    nav, aside {
+        position: static;
+    }
+    
+    .flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

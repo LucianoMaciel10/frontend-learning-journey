@@ -1,0 +1,76 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: #E56262;
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 2px 2px 3px 2px rgba(0,0,0,0.2);
+    animation: agrandar 2s infinite both alternate;
+}
+
+.second-circle {
+    width: 50px;
+    height: 50px;
+    animation: agrandar-second 2s infinite both alternate;
+}
+
+.third-circle {
+    width: 25px;
+    height: 25px;
+    animation: agrandar-third 2s infinite both alternate;
+}
+
+@keyframes agrandar {
+    0% {
+        transform: scale(0);
+    }
+    100% {
+        box-shadow: 10px 10px 15px 0 rgba(0,0,0,0.3);
+        transform: scale(1);
+    }
+}
+
+@keyframes agrandar-second {
+    0%, 30% {
+        transform: scale(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes agrandar-third {
+    0%, 70% {
+        transform: scale(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}

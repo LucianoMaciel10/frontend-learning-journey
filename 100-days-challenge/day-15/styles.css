@@ -1,0 +1,161 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;   
+    background: linear-gradient(45deg,#3B93AD, #5BA05C);
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 275px;
+    transform: translate(-50%,-50%);
+}
+
+.upload_file-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(109, 109, 109);
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.27);
+}
+
+.upload_file-container::before {
+    content: '';
+    position: absolute;
+    top: 55px;
+    width: 100%;
+    height: 1px;
+    background-color: rgb(224, 222, 222);
+}
+
+.image-upload-container {
+    display: grid;
+    opacity: 1;
+    place-content: center;
+    position: relative;
+    width: 100px;
+    height: 80px;
+    border-radius: 2px;
+    border: dashed 1px rgb(146, 144, 144);
+    overflow: hidden;
+    transition: border-color .3s;
+}
+
+.material-icons {
+    color: #BDBDBD;
+    font-size: 45px;
+}
+
+.upload-button {
+    width: 140px;
+    height: 45px;
+    margin-bottom: 25px;
+    margin-top: 7px;
+    background-color: #6ECE3B;
+    border: none;
+    font-family: 'Lucida Sans Unicode';
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    border-bottom: solid 3px #498C25;
+}
+
+.upload-button:hover {
+    box-shadow: 0 0 8px#6ECE3B;
+}
+
+.title {
+    margin-top: 15px;
+    margin-bottom: 23px;
+    font-size: 18px;
+}
+
+.input {
+    display: none;
+}
+
+.file-name {
+    font-size: 12px;
+    opacity: 1;
+    position: absolute;
+    top: 32px;
+    left: 4px;
+    transition: opacity .3s;
+}
+
+.load {
+    transform: rotate(45deg);
+    animation: loading 4s both;
+}
+
+@keyframes loading {
+    0% {
+        opacity: 0;
+    }
+    15% {
+        opacity: 1;
+        transform: rotate(45deg);
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: rotate(380deg);
+    }
+}
+
+.green-line-container {
+    position: absolute;
+    top: -1px;
+    width: 100%;
+    height: 1px;
+}
+
+.green-line {
+    background-color:#6ECE3B;
+    width: 0%;
+    height: 3px;
+    position: absolute;
+    top: 55px;
+}
+
+.show {
+    opacity: 0;
+    animation: appear 1s both;
+}
+
+@keyframes appear {
+    to {
+        opacity: 1;
+    }
+}
+
+.load-bar {
+    animation: green-load-bar 4s both;
+}
+
+@keyframes green-load-bar {
+    to {
+        width: 100%;
+    }
+}

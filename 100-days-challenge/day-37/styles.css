@@ -1,0 +1,70 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-color: #bb4e4e;
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.img {
+    user-select: none;
+    top: 120px;
+    width: 120px;
+    height: 160px;
+    position: absolute;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.700);
+    transition: left .5s, top .5s, transform .5s, filter .5s;
+}
+
+.position-1 {
+    left: 140px;
+    transform: scale(1.25);
+    filter: brightness(1.15);
+    z-index: 100;
+}
+
+.position-2 {
+    left: 240px;
+    z-index: 0;
+}
+
+.position-3 {
+    left: 40px;
+    z-index: 50;
+}
+
+.position-2-invert {
+    left: 240px;
+    z-index: 50;
+}
+
+.position-3-invert {
+    left: 40px;
+    z-index: 0;
+}
+
+.back {
+    transform: scale(1);
+    cursor: pointer;
+    filter: brightness(.65) blur(.8px);
+}

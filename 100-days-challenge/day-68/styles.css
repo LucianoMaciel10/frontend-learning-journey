@@ -1,0 +1,158 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,600,700);
+
+body {
+    background-color: #333;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    background-color: #2C3E50;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+    display: grid;
+    place-content: center;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+circle {
+    cursor: pointer;
+}
+
+.progress-circle svg {
+    position: absolute;
+}
+
+.progress-circle circle {
+    stroke-width: 2;
+    fill: transparent;
+    transition: stroke-width .4s;
+}
+
+.desaparecer {
+    animation: desaparecer both .8s;
+}
+
+@keyframes desaparecer {
+    0% {
+        transform: scale(1);
+    }
+    30% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+.progress-bar {
+    stroke-linecap: round;
+    transform-origin: 50% 50%;
+    stroke: #1ede27; /* Color del fondo del círculo */
+    stroke-dasharray: 345; /* Este valor es el perímetro del círculo */
+    stroke-dashoffset: 30;
+}
+
+.spinning-circle {
+    animation: progress 4s infinite linear;
+}
+
+@keyframes progress {
+    0% {
+        stroke-dashoffset: 30;
+    }
+    50% {
+        stroke-dashoffset: 375;
+    }
+    100% {
+        stroke-dashoffset: 690;
+        transform: rotate(-360deg);
+    }
+}
+
+.material-icons {
+    font-size: 65px;
+    color: #1ede27;
+    user-select: none;
+}
+
+.circles-container {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transform: scale(0);
+    opacity: 0;
+}
+
+.circle {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #1ede27;
+}
+
+.show-circles {
+    animation: show-circles .4s both;
+}
+
+@keyframes show-circles {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.circle-1 {
+    top: 0px;
+    animation: up-down infinite alternate .5s .3s ease-in-out;
+}
+
+.circle-2 {
+    animation: up-down infinite alternate .5s .2s ease-in-out;
+}
+
+.circle-3 {
+    animation: up-down infinite alternate .5s ease-in-out;
+}
+
+@keyframes up-down {
+    0% {
+        top: 5px;
+    }
+    100% {
+        top: -5px;
+    }
+}

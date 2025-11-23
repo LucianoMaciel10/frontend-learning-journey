@@ -1,0 +1,95 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: #2C2E2E;
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.pacman {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #F4D146;
+}
+
+.eye {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    top: 13px;
+    left: 48px;
+    border-radius: 50%;
+    background-color: #2C2E2E;
+    animation: move-eye .35s ease-in-out infinite alternate;
+}
+
+@keyframes move-eye {
+    to {
+        transform: translate3d(5px, 3px, 0);
+    }
+}
+
+.mount {
+    position: absolute;
+    width: 55px;
+    height: 80px;
+    top: 10px;
+    clip-path: polygon(100% 0, 0 50%, 100% 100%);
+    left: 47px;
+    background-color: #2C2E2E;
+    animation: close-mount .35s ease-in-out infinite alternate;
+}
+
+@keyframes close-mount {
+    to {
+        clip-path: polygon(100% 50%, 0 50%, 100% 50%);
+    }
+}
+
+.points {
+    position: absolute;
+    width: 300px;
+    height: 30px;
+    top: 35px;
+    left: 25px;
+    overflow: hidden;
+}
+
+.points::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    width: 200%;
+    height: 50px;
+    border-spacing: 20px;
+    background: radial-gradient(circle, #F4D146 8px, transparent 0) 0 0 / 60px 60px;
+    animation: movement-points 3s linear infinite;
+}
+
+@keyframes movement-points {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}

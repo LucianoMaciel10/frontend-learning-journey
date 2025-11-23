@@ -1,0 +1,68 @@
+.profile-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.twitter-card, .twitter-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.twitter-card {
+    max-width: 440px;
+}
+
+.text {
+    padding: 0 15px 0 6px;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    color: #fff;
+}
+
+.user {
+    line-height: 1;
+    color: #c0c0c0;
+}
+
+.follow-btn {
+    cursor: pointer;
+    border-radius: 20px;
+    padding: 6px 12px;
+    border: none;
+    font-weight: 900;
+    border: 2px solid #969696;
+    transition: background-color .3s;
+}
+
+.follow-btn:hover {
+    background-color: #cbcbcb;
+}
+
+.is-following {
+    background-color: transparent;
+    color: #fff;
+    width: 140px;
+}
+
+.is-following:hover {
+    background-color: rgba(255, 0, 0, 0.136);
+    color: rgba(255, 0, 0, 0.600);
+    border-color: rgba(255, 0, 0, 0.450);
+}
+
+.is-following:hover .follow-btn-text{
+    display: none;
+}
+
+.is-following:hover .stop-follow {
+    display: block;
+}
+
+.stop-follow {
+    display: none;
+}

@@ -1,0 +1,137 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: linear-gradient(#28404E,#1C2E38);
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    height: 100%;
+    color: #fff;
+    gap: 25px;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.steps-km-container {
+    display: flex;
+    gap: 100px;
+    font-size: 19px;
+}
+
+.title-container {
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: 100;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: -7px;
+    margin-bottom: -5px ;
+}
+
+.kcal-container {
+    font-size: 28px;
+    height: 130px;
+}
+
+.fact {
+    font-size: 14px;
+    color: #648192;
+    margin-top: -6px;
+}
+
+.blue-circle {
+    height: 70px;
+}
+
+.steps .progress-bar {
+    animation: load-progress-blue-1 2.5s both;
+}
+
+@keyframes load-progress-blue-1 {
+    from {
+        stroke-dashoffset: 344;
+    }
+    to {
+        stroke-dashoffset: 180;
+    }
+}
+
+.km .progress-bar {
+    animation: load-progress-blue-2 2.5s both;
+}
+
+@keyframes load-progress-blue-2 {
+    from {
+        stroke-dashoffset: 344;
+    }
+    to {
+        stroke-dashoffset: 245;
+    }
+}
+
+.blue-circle .progress-bar {
+    stroke: #5CE1EC;
+}
+
+.progress-circle svg {
+    position: absolute;
+    transform: rotate(-90deg); /* Rotar para que el progreso comience desde arriba */
+}
+
+.progress-circle circle {
+    fill: none;
+    stroke-width: 10;
+}
+
+.blue-circle circle {
+    stroke-width: 7;
+}
+
+p {
+    white-space: nowrap; 
+    width: 200px; 
+    border: 1px solid #000000;
+    overflow: hidden;
+    word-wrap: break-word;
+}
+
+.background-circle {
+    stroke: #1B2A33; /* Color del fondo del círculo */
+}
+
+.progress-bar {
+    stroke: #27E1AE; /* Color del progreso */
+    stroke-linecap: round; /* Hace que los bordes del progreso sean redondeados */
+    stroke-dasharray: 345; /* Este valor es el perímetro del círculo */
+    stroke-dashoffset: 345; /* Ajusta este valor para representar el progreso (en este caso, alrededor de 25%) */
+    animation: load-progress-green 2.5s both; /* Animación suave */
+}
+
+@keyframes load-progress-green {
+    from {
+        stroke-dashoffset: 345;
+    }
+    to {
+        stroke-dashoffset: 65;
+    }
+}

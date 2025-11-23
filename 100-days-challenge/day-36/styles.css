@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-color: #2B3642;
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.menu {
+    width: 320px;
+    height: 250px;
+    background-color: #fff;
+}
+
+.list {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+.nav-bar {
+    display: flex;
+    width: 100%;
+    background-color: #3D4D5E;
+}
+
+.list-item {
+    cursor: pointer;
+    user-select: none;
+    color: #8398AD;
+    height: 100%;
+    margin-right: -5px;
+    padding: 11px;
+    font-size: 18px;
+    transition: background-color .5s;
+}
+
+.list-item:hover {
+    color: #fff;
+}
+
+.search-icon {
+    font-size: 20px;
+    margin-right: 0;
+    pointer-events:none;
+}
+
+.list-item-clicked {
+    background-color: #5DA2ED;
+    color: #fff;
+}
+
+h1 {
+    font-size: 17px;
+    font-weight: 400;
+    color: #4f4040;
+}
+
+.main-content {
+    height: 100%;
+    padding: 25px;
+    transition: transform .5s, opacity .5s;
+}
+
+.lines {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.gray-line {
+    width: 100%;
+    height: 4px;
+    background-color: #00000015;
+}
+
+.gray-line-1 {
+    margin-top: 20px;
+    width: 93%;
+    height: 4px;
+}
+
+.gray-line-2 {
+    width: 100%;
+}
+
+.gray-line-3 {
+    width: 90%;
+}
+
+.gray-line-4 {
+    width: 95%;
+}
+
+.gray-line-5 {
+    margin-bottom: 10px;
+    width: 20%;
+}
+
+.gray-line-6 {
+    width: 100%;
+}
+
+.gray-line-7 {
+    width: 88%;
+}
+
+.gray-line-8 {
+    width: 93%;
+}
+
+.gray-line-9 {
+    width: 97%;
+}
+
+.gray-line-10 {
+    width: 60%;
+}
+
+.content-out {
+    transform: translateY(5px);
+    opacity: 0;
+}
+
+.content-in {
+    transform: translateY(0px);
+    opacity: 1;
+}

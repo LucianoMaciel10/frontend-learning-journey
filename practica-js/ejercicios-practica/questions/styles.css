@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+    text-transform: capitalize;
+}
+
+html, body {
+    height: 100vh;
+    width: 100vw;
+}
+
+.title-container {
+    position: relative;
+    margin:0;
+    height: 30%;
+}
+
+.title {
+    position: absolute;
+    font-size: 50px;
+    left: 50%;
+    bottom: 15%;
+    transform: translate(-50%, -50%);
+    color: #AB905C;
+    font-weight: 600;
+    font-family: "Great Vibes";
+    letter-spacing: 4px;
+    text-wrap: nowrap;
+}
+
+.question-container {
+    font-family: "Roboto";
+    letter-spacing: 2px;
+    font-size: 20px;
+    width: 80%;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.231);
+    width: 40vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: height .5s;
+}
+
+summary::marker {
+    content: '';
+} 
+
+.summary-elements {
+    position: relative;
+    display: flex;
+    padding: 25px 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+details[open] .summary-elements::before {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    height: 1px;
+    width: 92%;
+    background-color: rgba(170, 170, 170, 0.738);
+}
+
+p {
+    color: #8a8a8a;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+details[open] p {
+    padding: 35px 20px 5px 20px;
+}
+
+.questions {
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+svg {
+    color:#AB905C;
+    min-width: 3vw;
+    min-height: 3vh;
+    margin-right: 10px;
+}
+
+.question {
+    padding-right: 60px;
+}
+
+input {
+    display: none;
+}
+
+@media (max-width:1500px) {
+    details[open] .summary-elements::before {
+        width: 90%;
+    }
+}
+
+@media (max-width:900px) {
+    svg {
+        min-width: 4vw;
+        min-height: 4vh;
+    }
+
+    .question {
+        padding-right: 10px;
+    }
+}
+
+@media (max-width:950px) {
+    details[open] .summary-elements::before {
+        width:85%;
+    }
+}

@@ -1,0 +1,54 @@
+.navbar {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: rgb(82, 80, 79);
+    box-shadow: 0 0 15px 5px rgba(0, 0, 0, 0.618);
+}
+
+a {
+    text-decoration: none;
+}
+
+.h1 {
+    font-size: 26px;
+    padding: 0;
+    margin: 0;
+    color: rgba(53, 227, 207, 0.76);
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    letter-spacing: 1px;
+}
+
+.link-item {
+    font-size: 20px;
+    line-height: 1.6;
+    position: relative;
+    color: rgba(53, 227, 207, 0.76);
+}
+
+.link-item:hover {
+    color: rgb(196, 109, 188);
+}
+
+.link-item::before {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 10%;
+    background-color: rgb(196, 109, 188);
+    width: 80%;
+    height: 2px;
+    visibility: hidden;
+}
+
+.link-item:hover::before {
+    visibility: visible;
+}

@@ -1,0 +1,58 @@
+body {
+    background-color: #333;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+}
+
+.gradient-element {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    transition: opacity 2s;
+}
+
+.one {
+    background: linear-gradient(-220deg,rgba(228, 122, 47, 0.89), rgba(166, 202, 38, 0.838));
+}
+
+.two {
+    background: linear-gradient(-220deg,rgba(96, 226, 226, 0.709), rgba(135, 76, 208, 0.659));
+    top: 0px;
+    left: 0px;
+    height: 110%;
+    width: 110%;
+    opacity: 0;
+    animation: desaparecer 3s infinite alternate ease-in-out;
+}
+
+@keyframes desaparecer {
+    to {
+        opacity: 1;
+        top: -40px;
+        left: -40px;
+    }
+}
+
+
+

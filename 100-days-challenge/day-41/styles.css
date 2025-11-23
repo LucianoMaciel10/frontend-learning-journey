@@ -1,0 +1,97 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    background-color: #cccbcb;
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 4px;
+}
+
+.img {
+    width: 128px;
+    cursor: pointer;
+    position: relative;
+    transition: transform .6s, filter .5s;
+    animation: intro .6s .2s ease-in-out;
+}
+
+@keyframes intro {
+    0% {
+        transform: scale(3.065);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.img:hover {
+    filter: brightness(0.7);
+}
+
+.img-select {
+    transform: scale(3.065);
+    filter: brightness(1);
+}
+
+.img-select:hover {
+    filter: brightness(1);
+}
+
+.top-left {
+    transform-origin: top left;
+}
+
+.top {
+    transform-origin: top;
+}
+
+.top-right {
+    transform-origin: top right;
+}
+
+.left {
+    transform-origin: left;
+}
+
+.right {
+    transform-origin: right;
+}
+
+.bottom-left {
+    transform-origin: bottom left;
+}
+
+.bottom {
+    transform-origin: bottom;
+}
+
+.bottom-right {
+    transform-origin: bottom right;
+}
+
+.black {
+    filter: brightness(0);
+}

@@ -1,0 +1,99 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-color: #9B59B6;
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+}
+
+.cosa-rara {
+    position: relative;
+    width: 80px;
+    height: 90px;
+    background-color: #fff;
+    transition: scale 1s;
+}
+
+.circle {
+    position: absolute;
+    width: 50px;
+    height: 53px;
+    border-radius: 50%;
+    background-color:#9B59B6;
+    top: 17px;
+}
+
+.circle-1 {
+    left: -40px;
+}
+
+.circle-2 {
+    left: 70px;
+}
+
+.cuadrado {
+    position: absolute;
+    width: 50px;
+    height: 54px;
+    background-color:#9B59B6;
+}
+
+.cuadrado-1 {
+    top: -39px;
+    left: -15px;
+    transform: rotate(60deg);
+}
+
+.cuadrado-2 {
+    top: -39px;
+    left: 44px;
+    transform: rotate(-60deg);
+}
+
+.cuadrado-3 {
+    top: 73px;
+    left: 46px;
+    transform: rotate(60deg);
+}
+
+.cuadrado-4 {
+    top: 73px;
+    left: -15px;
+    transform: rotate(-60deg);
+}
+
+.zoom {
+    scale: 10;
+}
+
+.cosa-rara-2 {
+    scale: 0;
+    background-color: #9B59B6;
+}
+
+.zoom2 {
+    scale: .1;
+}
+
+.white {
+    background-color: #fff;
+}

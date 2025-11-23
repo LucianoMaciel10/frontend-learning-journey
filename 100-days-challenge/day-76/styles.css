@@ -1,0 +1,91 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,600,700);
+body {
+  background-color: #333;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", Helvetica, sans-serif;
+}
+
+.frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  margin-top: -200px;
+  background-color: #34495E;
+  margin-left: -200px;
+  border-radius: 2px;
+  box-shadow: 4px 8px 16px 0 rgba(0, 0, 0, 0.1);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  display: grid;
+  place-content: center;
+}
+
+.container {
+  perspective: 400px;
+  background-color: red;
+  position: relative;
+}
+
+input {
+  padding: 15px 25px;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-weight: 600;
+  color: #475A6D;
+  font-size: 15px;
+  transform-style: preserve-3d;
+  transform-origin: top;
+  transition: transform 1s;
+  backface-visibility: hidden;
+}/*# sourceMappingURL=styles.css.map */
+
+input:valid {
+  transform: rotateX(180deg);
+}
+
+.back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  bottom: 50px;
+  background-color: #fff;
+  padding: 15px 25px;
+  text-align: center;
+  font-weight: 900;
+  color: #34495E;
+  font-size: 15px;
+  transform: rotateX(-180deg);
+  transform-origin: bottom;
+  transform-style: preserve-3d;
+  transition: transform 1s;
+  z-index: -1;
+}
+
+input:valid + .back {
+  transform: rotateX(0);
+  box-shadow: 5px 0px 5px rgba(0, 0, 0, 0.311);
+}
+
+.key {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  background-color: #64C760;
+  z-index: -10;
+  display: grid;
+  place-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.311);
+}

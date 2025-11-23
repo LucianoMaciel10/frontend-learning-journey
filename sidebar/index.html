@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <aside class="sidebar">
+      <form class="sidebar-form">
+        <input type="checkbox" id="open-menu" checked>
+        <label for="open-menu" class="material-icons sidebar-boton close-button">arrow_back_ios</label>
+        <label for="open-menu" class="material-icons sidebar-boton open-button">arrow_forward_ios</label>
+      </form>
+      <p></p>
+      <nav class="sidebar-nav">
+        <ul class="sidebar__list">
+          <li class="sidebar__item">
+            <span class="material-icons"><a href="#">home</a></span>
+            <a class="indicacion" href="#">Inicio</a>
+          </li>
+          <li class="sidebar__item">
+            <span class="material-icons"><a href="#">shopping_cart</a></span>
+            <a class="indicacion" href="#">Tienda</a>
+          </li>
+          <li class="sidebar__item">
+            <span class="material-icons"><a href="#">info</a></span>
+            <a class="indicacion" href="#">noticias</a>
+          </li>
+          <li class="sidebar__item">
+            <span class="material-icons"><a href="#">notifications</a></span>
+            <a class="indicacion" href="#">Notificaciones</a>
+          </li>
+        </ul>
+        <ul class="sidebar__list">
+          <li class="sidebar__item">
+            <span class="material-icons"><a href="#">settings</a></span>
+            <a class="indicacion" href="#">Ajustes</a>
+          </li>
+          <li class="sidebar__item">
+            <span class="material-icons"><a href="#">logout</a></span>
+            <a class="indicacion" href="#">Salir</a>
+          </li>       
+        </ul>
+      </nav>
+    </aside>
+  </body>
+</html>

@@ -1,0 +1,82 @@
+.button-prev, .button-next {
+    position: fixed;
+}
+
+.button-prev {
+    top: 50%;
+    left: 10%;
+} 
+
+.button-next {
+    top: 50%;
+    right: 10%;
+}
+
+@media (min-width:1400px) {
+    .button-prev {
+        left: 30%;
+    } 
+    
+    .button-next {
+        right: 30%;
+    }
+}
+
+@media (max-width:800px) {
+    .button-prev {
+        left: 0;
+    } 
+    
+    .button-next {
+        right: 0;
+    }
+}
+
+.pokemon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(44, 44, 44);
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    border-radius: 50%;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.605);
+}
+
+h2 {
+    text-transform: capitalize;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+.limit-pokemons {
+    width: 220px;
+    position: fixed;
+    top: 20px;
+    left: 10px;
+}
+
+.input-limit {
+    width: 30%;
+    height: 25px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.reset-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}

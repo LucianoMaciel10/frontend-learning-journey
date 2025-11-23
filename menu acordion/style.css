@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui;
+    background-color: #488;
+}
+
+.faq {
+    max-width: clamp(300px, 70%, 900px);
+    margin: auto;
+}
+
+details {
+    background-color: rgb(255, 255, 255);
+    margin: 7px;
+    padding: 7px;
+    max-height: 34px;
+    transition: max-height 2s;
+    overflow: hidden;
+}
+
+.content {
+    margin-top: 8px;
+    padding: 7px 20px;
+    border-top: 1px solid black;
+    font-size: .8rem;
+}
+
+details[open] {
+    max-height: 400px;
+}
+
+details[open] .content {
+    animation: aparecer 1s .3s both;
+}
+
+summary::marker {
+    content: '';
+} 
+
+summary::before {
+    font-weight: 900;
+    content: '+';
+    color: #488;
+    position: absolute;
+    right: 0;
+}
+
+details[open] summary::before {
+    content: '-';
+}
+
+summary {
+    user-select: none;
+    position: relative;
+}
+
+details b {
+    color: white;
+    background-color: rgb(56, 114, 114);
+    padding: 0 3px;
+    margin-right: 4px;
+}
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        translate: 0 -20px;
+        border-top: transparent 1px solid;
+    }
+    50% {
+        border-top: transparent 1px solid;
+    }
+    100% {
+        opacity: 1;
+        border-top: solid 1px rgb(56, 114, 114);
+        translate: 0 0;
+    }
+}

@@ -1,0 +1,75 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,600,700);
+
+body {
+    background-color: #333;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    background-color: #F39C12;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+    display: grid;
+    place-content: center;
+}
+
+.text {
+    font-size: 30px;
+    text-shadow: 2px 2px #F3841F;
+    margin-right: 110px;
+}
+
+.animals {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 60%;
+    top: 1px;
+    left: 74px;
+    font-weight: 600;
+    animation: movement 8s infinite ease-in-out;
+
+}
+
+@keyframes movement {
+    0%,20% {
+        transform: translateY(0);
+    }
+    25%,45% {
+        transform: translateY(-43px);
+    }
+    50%,70% {
+        transform: translateY(-86px);
+    }
+    75%,95% {
+        transform: translateY(-129px);
+    }
+    100% {
+        transform: translateY(-170px);
+    }
+}
+
+.text-container {
+    position: relative;
+    width: 120%;
+    overflow: hidden;
+    height: 110%;
+}

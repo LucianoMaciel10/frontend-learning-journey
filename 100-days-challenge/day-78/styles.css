@@ -1,0 +1,65 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,600,700);
+body {
+  background-color: #333;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", Helvetica, sans-serif;
+}
+
+.frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  margin-top: -200px;
+  background-image: linear-gradient(#48e, #f3f);
+  margin-left: -200px;
+  border-radius: 2px;
+  box-shadow: 4px 8px 16px 0 rgba(0, 0, 0, 0.1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  display: grid;
+  place-content: center;
+}
+
+.container {
+  width: 400px;
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hover-me {
+  width: 50%;
+  height: 25%;
+  cursor: pointer;
+  background-color: #ce677d;
+  display: grid;
+  place-content: center;
+  color: #fff;
+  text-transform: uppercase;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.container .hover-me:first-child:hover {
+  transform: scale(1.03);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.500);
+}
+
+.container .hover-me:nth-child(2):hover {
+  transform: scale(1.04);
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.500);
+}
+
+.container .hover-me:last-child:hover {
+  transform: scale(1.05);
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.550);
+}

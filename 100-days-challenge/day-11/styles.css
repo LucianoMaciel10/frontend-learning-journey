@@ -1,0 +1,120 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: #4CB6DE;
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.parrafo {
+    color: white;
+    font-size: 26px;
+    width: 350px;
+    height: 300px;
+    margin-top: 90px;
+}
+
+.obsession {
+    background-color: #286F8A;
+    padding-bottom: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin-right: 5px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.difinition {
+    background-color: hsl(197, 55%, 35%);
+    top: 20px;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.name {
+    margin-top: 20px;
+    font-style: italic;
+    font-weight: 200;
+    font-size: 20px;
+}
+
+.text::before {
+    content: '„';
+    opacity: 20%;
+    font-family: Arial;
+    position: absolute;
+    top: -136px;
+    left: -22px;
+    font-size: 250px;
+}
+
+.barra-blanca {
+    background-color: white;
+    color:#286F8A;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    padding-left: 15px;
+}
+
+.obsession-definition {
+    width: 270px;
+    height: 100px;
+    position: absolute;
+    top: -5px;
+    left: 38px;
+    opacity: 0;
+    visibility: hidden;
+    transition: top .7s ease, opacity .7s;
+}
+
+.obsession:hover .obsession-definition {
+    visibility: visible;
+    top: 23px;
+    opacity: 1;
+}
+
+.obsession-definition::before {
+    content: '';
+    background-color:#286F8A;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 119px;
+    left: 125px;
+    clip-path: polygon(50% 60%, 0 0, 100% 0);
+}
+
+.material-icons {
+    margin-left: 10px;
+    font-size: 16px;
+    transition: transform .4s;
+}
+
+.material-icons:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}

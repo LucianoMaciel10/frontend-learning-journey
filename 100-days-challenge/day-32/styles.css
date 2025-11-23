@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-image: linear-gradient(-150deg, #FCAF3A, #D35A2A);
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.button-container {
+    width: 130px;
+    height: 40px;
+    border-radius: 30px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.224);
+}
+
+.button {
+    cursor: pointer;
+    display: grid;
+    place-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    transition: background-color .3s, color .3s;
+    user-select: none;
+}
+
+.numbers {
+    font-size: 20px;
+    font-weight: 600;
+    color: #6A85A0;
+    user-select: none;
+    transition: transform .4s, opacity .4s;
+}
+
+.decrement {
+    margin-left: 5px;
+    color: rgb(228, 109, 109);
+}
+
+.increment {
+    margin-right: 5px;
+    color: rgb(95, 169, 95);
+}
+
+.decrement:hover {
+    background-color: rgb(228, 109, 109);
+    color: #fff;
+}
+
+.increment:hover {
+    background-color: rgb(121, 184, 121);
+    color: #fff;
+}
+
+.material-icons {
+    font-size: 32px;
+}

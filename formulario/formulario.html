@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta name="description" content="Pagina que muestra un formulario de registro y algunos campos extra para llenar">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario</title>
+  <style>
+    body {
+    background-color: rgb(21, 21, 21);
+    font-family: sans-serif;
+    color: rgb(214, 213, 213);
+    margin: 0;
+    background: linear-gradient(rgb(44, 44, 44), rgb(0, 0, 0));
+    height: 909px;
+}
+
+.edit_form {
+    border: solid rgb(53, 52, 52) 1px;
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+    margin-top: 50px;
+    box-shadow: 0 0 20px rgb(60, 59, 59);
+    font-size: 18px;
+}
+
+.edit_input {
+    padding: 5px;
+    width: 100%;
+    font-size: 18px;
+    height: 45px;
+    background-color: rgb(53, 52, 52);
+    border: none;
+    border-bottom: solid rgb(88, 87, 87);
+    box-sizing: border-box;
+    margin-bottom: 12px;
+    box-shadow: 0 0 9px 1px black;
+    border-radius: 10px;
+    color: rgb(214, 213, 213);
+    margin-top: 2px;
+}
+
+.edit_input_area {
+    min-width: 100%;
+    min-height: 150px;
+    font-family: sans-serif;
+    resize: none;
+}
+
+.title {
+    margin: 0;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 100;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.submit_button { 
+    text-align: center;
+}
+
+button {
+    background-color: hsl(0, 3%, 21%);
+    color: rgb(214, 213, 213);
+    height: 35px;
+    width: 95px;
+    font-size: 22px;
+    box-shadow: 0 0 9px 1px black;
+    border-radius: 5px;
+}
+
+label {
+    font-size: 0.9em;
+}
+
+fieldset {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: solid rgb(78, 78, 78) 2px;
+}
+
+legend {
+    color: rgb(105, 104, 104);
+    padding: 0 6px;
+}
+
+.input_checkbox {
+    margin-bottom: 20px;
+}
+
+.primer_fieldset {
+    margin-bottom: 20px;
+}
+
+a {
+    color: #69f;
+    text-decoration: none;
+}
+  </style>
+  <title>Formulario</title>
+</head>
+  <body>
+    <form class="edit_form">
+      <h1 class="title">Formulario</h1>
+      <fieldset class="primer_fieldset">
+        <legend>INFORMACION BASICA</legend>
+        <!--SIMPLE INPUTS-->
+        <label>Nombre completo
+          <input required class="edit_input" type="text" placeholder="Lucas Perez">
+        </label>
+        <label>Email
+          <input required class="edit_input" type="email" placeholder="ejemplo@gmail.com">
+        </label>
+
+        <!--SELECT & OPTIONS-->
+        <label>
+          Ingresar como
+          <div>
+            <select class="edit_input">
+              <option value="value1">Estudiante</option>
+              <option value="value2">Profesor</option>
+              <option value="value3">Manager</option>
+            </select>
+          </div>
+        </label>
+      </fieldset>
+      
+      <fieldset>
+        <legend>INFORMACION OPCIONAL</legend>
+        <label>
+          Referente
+          <div>
+            <input class="edit_input" list="reference">
+            <datalist id="reference" class="edit_input">
+              <option value="value1">Un amigo</option>
+              <option value="value2">Un familiar</option>
+              <option value="value3">Gracias a internet</option>
+            </datalist>
+          </div>
+        </label>
+
+        <!--TEXT AREA-->
+        <label>
+          Comentarios
+          <div>
+            <textarea class="edit_input edit_input_area" placeholder="Dejanos tu comentario..."></textarea>
+          </div>
+        </label>
+      </fieldset>
+
+      <!--CHECKBOXS-->
+      <div>
+        <label>
+          Acepto los <a href="terms.html" target="_blank">terminos y condiciones</a>
+          <input required class="input_checkbox" type="checkbox">
+        </label>
+      </div>  
+      <div>
+        <label>
+          Quiero recibir notificaciones a mi correo
+          <input class="input_checkbox" type="checkbox">
+        </label>
+      </div>
+
+      <div class="submit_button">
+        <button>Enviar</button>
+      </div>
+    </form>
+  </body>
+</html>

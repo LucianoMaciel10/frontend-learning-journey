@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: system-ui;
+    --bg-color: rgb(209, 128, 167);
+    --chat-bg-color: #fff;
+    --dark-color: rgb(182, 94, 166);
+}
+
+.chat {
+    font-size: 1.5rem;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat__all-content {
+    max-width: clamp(300px, 70%, 900px);
+    background-color: var(--chat-bg-color);
+    border-radius: 20px;
+    box-shadow: 2px 2px 9px #0007;
+}
+
+.chat__user {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--dark-color);
+}
+
+.chat__user img {
+    margin: 4px;
+    max-width: 3.5rem;
+    border-radius: 50%;
+}
+
+.chat__content {
+    padding: 12px;
+}
+
+.msg {
+    background-color: var(--bg-color);
+    color: var(--chat-bg-color);
+    font-size: .6rem;
+    padding: 7px;
+    border-radius: 9px 9px 9px 0;
+    position: relative;
+    z-index: 10;
+    max-width: clamp(300px, 70%, 600px);
+    margin: 10px 6px;
+    width: fit-content;
+    box-shadow: 2px 2px 9px #0007;
+    font-size: 1rem;
+}
+
+.msg::before {
+    content: '';
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    background-color: var(--bg-color);
+    bottom: -6px;
+    left: -6px;
+    clip-path: polygon(45% 0, 0% 100%, 100% 51%);
+    z-index: -1;
+}
+
+.self {
+    border-radius: 9px 9px 0 9px;
+    background-color: var(--dark-color);
+    margin-left: auto;
+}
+
+.self::before{
+    background-color: var(--dark-color);
+    bottom: -6px;
+    left: auto;
+    right: -6px;
+    clip-path: polygon(0 53%, 100% 100%, 51% 0);
+}
+
+.send_msg {
+    margin-top: 2px;
+    display: flex;
+    width: 70%;
+    max-width: 900px;
+    min-width: 300px;
+}
+
+.chat__input {
+    border-radius: 10px;
+    margin-top: 2px;
+    width: 90%;
+    outline: none;
+    font-size: 1rem;
+    padding: 12px;
+    border: none;
+    box-shadow: 2px 2px 9px #0007;
+}
+
+.send__button {
+    padding: 3px;
+    width: 10%;
+    margin-left: 1px;
+    color: var(--chat-bg-color);
+    border-radius: 10px;
+    background-color: rgb(181, 177, 177);
+    border: none;
+    box-shadow: 2px 2px 9px #0007;
+}
+
+.send__button:active {
+    background-color: rgb(152, 151, 151);
+}
+
+.line__contact {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.more {
+    margin-right: 20px;
+    font-size: 35px !important; 
+}
+
+.more, img, .send__button {
+    cursor: pointer;
+}

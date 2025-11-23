@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    text-transform: capitalize;
+}
+
+html, body {
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.section-center {
+    height: 100%;
+    padding-top: 100px;
+}
+
+.section-center h3 {
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-align: center;   
+    padding: 0 20px;
+    font-size: 1.5vw;
+}
+
+.lorem-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+label {
+    letter-spacing: 4px;
+    font-size: 1vw;
+    margin-right: 10px;
+}
+
+input {
+    width: 3vw;
+}
+
+.lorem-form .btn {
+    background-color: rgb(104, 161, 246);
+    border-radius: 10px;
+    width: 5vw;
+    border: none;
+    text-transform: uppercase;
+    display: grid;
+    padding: 8px 56px;
+    color: #fff;
+    place-content: center;
+    margin-left: 10px;
+    transition: background-color .2s;
+}
+
+.lorem-form .btn:hover {
+    background-color: rgb(173, 202, 247);
+    color: #fff;
+}
+
+.lorem-form .btn:active {
+    background-color: rgb(65, 137, 245) !important;
+    color: #fff !important;
+}
+
+.result {
+    width: 50%;
+    font-size: 1vw;
+    text-align: center;
+}
+
+.lorem-text {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+
+@media (max-width:1500px) {
+    .section-center h3 {
+        font-size: 1.8vw;
+    }
+    
+    label {
+        font-size: 1.3vw;
+    }
+    
+    input {
+        width: 4vw;
+    }
+    
+    .lorem-form .btn {
+        width: 7vw;
+    }
+
+    .result {
+        font-size: 1.2vw;
+        width: 60%;
+    }
+}
+
+@media (max-width:1100px) {
+    .section-center h3 {
+        font-size: 2.2vw;
+    }
+    
+    label {
+        font-size: 2vw;
+    }
+    
+    input {
+        width: 6vw;
+    }
+    
+    .lorem-form .btn {
+        width: 7vw;
+    }
+
+    .result {
+        font-size: 1.5vw;
+        width: 70%;
+    }
+}
+
+@media (max-width:800px) {
+    .section-center h3 {
+        font-size: 2.8vw;
+    }
+    
+    label {
+        font-size: 2.6vw;
+    }
+    
+    input {
+        width: 9vw;
+    }
+    
+    .lorem-form .btn {
+        width: 7vw;
+    }
+
+    .result {
+        font-size: 2vw;
+        width: 80%;
+    }
+}
+
+
+@media (max-width:600px) {
+    .section-center h3 {
+        font-size: 3.6vw;
+    }
+    
+    label {
+        font-size: 3.3vw;
+    }
+    
+    input {
+        width: 11vw;
+    }
+
+    .result {
+        font-size: 2.5vw;
+        width: 90%;
+    }
+}

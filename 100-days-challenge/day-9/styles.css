@@ -1,0 +1,219 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 6px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: #fff;
+    color: #333;
+    font-family: system-ui;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.clima-animation {
+    height: 76%;
+    width: 100%;
+    background-color: #1A2238;
+}
+
+.clima-info {
+    height: 24%;
+    width: 100%;
+    display: grid;
+    background-color: #fff;
+    grid-template-columns: 1fr 2fr 2fr;
+    gap: 20px;
+    align-items: center;
+    position: absolute;
+    z-index: 20;
+}
+
+.grados {
+    font-size: 50px;
+    color: #22305a;
+    margin-left: 20px;
+    font-weight: 200;
+}
+
+.info {
+    text-align: right;
+    margin-right: 20px;
+}
+
+.info-gray {
+    font-weight: 100;
+}
+
+.nube {
+    background-color: #26314F;
+    width: 350px;
+    height: 300px;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 10;
+}
+
+.nube-1 {
+    bottom: -90px;
+    left: -70px;
+}
+
+.nube-2 {
+    bottom: -90px;
+    left: 175px;
+}
+
+.nube-3 {
+    background-color: #303C5D;
+    bottom: -135px;
+    left: -135px;
+    z-index: 15;
+}
+
+.nube-4 {
+    background-color: #303C5D;
+    bottom: -105px;
+    left: 65px;
+    width: 330px;
+    z-index: 15;
+}
+
+.nube-5 {
+    background-color: #303C5D;
+    bottom: -140px;
+    left: 315px;
+    width: 190px;
+    z-index: 15;
+}
+
+.luna {
+    background-color: #F6EDBD;
+    width: 85px;
+    height: 85px;
+    bottom: 0;
+    left: 50px;
+    position: absolute;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgb(216, 207, 163);
+    animation: subir-luna 1s both;
+}
+
+@keyframes subir-luna {
+    from {
+        bottom: 0px;
+    }
+    to {
+        bottom: 275px;
+    }
+}
+
+.crater {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ECE1A8;
+}
+
+.crater-1 {
+    top: 20px;
+    left: 20px;
+}
+
+.crater-2 {
+    top: 15px;
+    left: 60px;
+}
+
+.crater-3 {
+    top:50px;
+    left: 25px;
+    width: 5px;
+    height: 5px;
+}
+
+.crater-4 {
+    top: 35px;
+    left: 50px;
+    width: 5px;
+    height: 5px;
+}
+
+.crater-5 {
+    top: 10px;
+    left: 70px;
+    width: 8px;
+    height: 8px;
+}
+
+.crater-6 {
+    top: -36px;
+    left: 40px;
+    width: 5px;
+    height: 5px;
+}
+
+.crater-7 {
+    top: 5px;
+    left: 10px;
+    width: 14px;
+    height: 14px;
+}
+
+.crater-8 {
+    top: -20px;
+    left: 30px;
+}
+
+.crater-9 {
+    top:-36px;
+    left: 5px;
+    width: 5px;
+    height: 5px;
+}
+
+.crater-10 {
+    top:-56px;
+    left: 50px;
+    width: 5px;
+    height: 5px;
+}
+
+.crater-11 {
+    top:-15px;
+    left: 65px;
+    width: 8px;
+    height: 8px;
+}
+
+@keyframes gota-caer {
+    from {
+        top:-10px;
+    }
+    to {
+        top:293px
+    }
+}
+
+.gota::after {
+    content: '';
+    position: absolute;
+    clip-path: polygon(38% 55%, 69% 0, 100% 100%, 0% 100%);
+    height: 10px;
+    width: 10px;
+    top: -7px;
+    background-color: rgb(97, 194, 233);
+}

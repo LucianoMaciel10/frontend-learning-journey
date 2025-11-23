@@ -1,0 +1,148 @@
+:root {
+    --main-color: #a9f09f;
+    --main-width: 50px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    background-color: #5CA4EA;
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+button {
+    cursor: pointer;
+    font-size: 18px;
+    padding: 20px 40px;
+    border: 1.5px solid #ffffff63;
+    background-color: transparent;
+    color: #fff;
+    text-transform: uppercase;
+    transition: background-color .5s, color .5s;
+}
+
+button:hover {
+    background-color: rgba(110, 176, 110, 0.358);
+    color: rgb(115, 213, 115);
+}
+
+.button-container {
+    position: relative;
+    overflow: hidden;
+    width: 178.7px;
+    height: 63.335px;
+    transition: box-shadow .5s;
+}
+
+.button-container:hover {
+    box-shadow: 0 0 30px rgba(0, 128, 0, 0.526);
+}
+
+.button-container:hover .line-1 {
+    animation: line1 .4s both;
+}
+
+.line-1 {
+    transform-origin: right;
+    position: absolute;
+    width: var(--main-width);
+    height: 1.6px;
+    background-color: var(--main-color);
+    top: -50px;
+    right: 0.7px;
+    rotate: 90deg;
+}
+
+@keyframes line1 {
+    0% {
+        top: -50px;
+    }
+    100% {
+        top: 150px;
+    }
+}
+
+.button-container:hover .line-2 {
+    animation: line2 .4s .25s both;
+}
+
+.line-2 {
+    position: absolute;
+    width: var(--main-width);
+    height: 1.3px;
+    background-color: var(--main-color);
+    bottom: 0;
+    right: -50px;
+}
+
+@keyframes line2 {
+    0% {
+        right: -50px;
+    }
+    100% {
+        right: 200px;
+    }
+}
+
+.button-container:hover .line-3 {
+    animation: line3 .4s .5s both;
+}
+
+.line-3 {
+    position: absolute;
+    width: var(--main-width);
+    height: 1.3px;
+    background-color: var(--main-color);
+    bottom: -30px;
+    left: -24px;
+    rotate: 90deg;
+}
+
+@keyframes line3 {
+    0% {
+        bottom: -30px;
+    }
+    100% {
+        bottom: 200px;
+    }
+}
+
+.button-container:hover .line-4 {
+    animation: line4 .4s .6s both;
+}
+
+.line-4 {
+    position: absolute;
+    width: var(--main-width);
+    height: 1.3px;
+    background-color: var(--main-color);
+    top: 0px;
+    left: -50px;
+}
+
+@keyframes line4 {
+    0% {
+        left: -50px;
+    }
+    100% {
+        left: 200px;
+    }
+}

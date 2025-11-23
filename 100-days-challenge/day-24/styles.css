@@ -1,0 +1,139 @@
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    overflow: hidden;
+    background: #57D895;
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.button {
+    display: grid;
+    place-content: center;
+    font-size: 20px;
+    letter-spacing: 2px;
+    width: 260px;
+    height: 55px;
+    color: #fff;
+    border-radius: 60px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    transition: background-color .2s, width .7s, border .7s;
+    cursor: pointer;
+    user-select: none;
+}
+
+.button:hover {
+    background-color: rgb(113, 195, 113);
+}
+
+svg {
+    transform: rotate(-90deg); /* Rotar para que el progreso comience desde arriba */
+}
+
+.progress-circle {
+    visibility: hidden;
+    position: absolute;
+    top: -46px;
+    left: -121px;
+    fill: none;
+    stroke-width: 2;
+    z-index: 100;
+}
+
+.show{
+    visibility: visible;
+}
+
+.background-circle {
+    stroke: #00000039; /* Color del fondo del círculo */
+}
+
+.progress-bar {
+    stroke: #fff; /* Color del progreso */
+    stroke-linecap: round; /* Hace que los bordes del progreso sean redondeados */
+    stroke-dasharray: 345; /* Este valor es el perímetro del círculo */
+    stroke-dashoffset: 345; /* Ajusta este valor para representar el progreso (en este caso, alrededor de 25%) */
+    transition: stroke 1s;
+}
+
+.animation-progress-bar {
+    animation: load-progress-green 2.5s both; /* Animación suave */
+}
+
+@keyframes load-progress-green {
+    from {
+        stroke-dashoffset: 345;
+    }
+    to {
+        stroke-dashoffset: 65;
+    }
+}
+
+.container-white-circle {
+    position: absolute;
+    top:1.5px;
+    left: 1px;
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+}
+
+.check {
+    transform: rotate(90deg);
+    font-size: 35px;
+    user-select: none;
+}
+
+.white-circle {
+    cursor: pointer;
+    z-index: 100;
+    transition: background-color 1s, visibility 1s;
+    display: grid;
+    place-content: center;
+}
+
+.white-circle::before {
+    content: '';
+    width: 56px;
+    height: 56px;
+    top:-1.2px;
+    left: -0.5px;
+    border-radius: 50%;
+    border: 2px #Fff solid;
+    position: absolute;
+    animation: bigger 1s 2.2s both;
+}
+
+@keyframes bigger {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 0;
+        transform: scale(1.8);
+    }
+}
+
+.change-bg-color {
+    background-color: #fff;
+}

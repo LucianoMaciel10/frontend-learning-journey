@@ -1,0 +1,68 @@
+body {
+    background-color: #333;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #333;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: grid;
+    place-content: center;
+}
+
+.input-container {
+    display: grid;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.535);
+    place-content: center;
+    width: 250px;
+    height: 40px;
+    background-color: #fff;
+}
+
+/* Estilo general para el input range */
+input[type="range"] {
+    position: relative;
+    cursor: pointer;
+    appearance: none;
+    width: 220px;
+}
+
+/* Estilo del track (la barra que se desliza) */
+input[type="range"]::-webkit-slider-runnable-track {
+    height: 6px;
+    background: #6fc96f; /* Color verde */
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.079);
+}
+
+/* Estilo del thumb (la bolita que se mueve) */
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    position: relative;
+    bottom: 2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff; /* Color blanco para el thumb */
+    border: 2px solid #6fc96f; /* Borde verde */
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.281); /* Sombra del thumb */
+    cursor: pointer;
+    margin-top: -6px; /* Centrar el thumb respecto al track */
+}

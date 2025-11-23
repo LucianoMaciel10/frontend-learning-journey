@@ -1,0 +1,79 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,600,700);
+
+body {
+    background-color: #333;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Helvetica, sans-serif;
+}
+
+.frame {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 400px;
+    margin-top: -200px;
+    background-color: #2C3E50;
+    margin-left: -200px;
+    border-radius: 2px;
+    box-shadow: 4px 8px 16px 0 rgba(0,0,0,0.1);
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+    display: grid;
+    place-content: center;
+}
+
+.hoverme-container {
+    position: relative;
+    width: 235px;
+    height: 95px;
+    cursor: pointer;
+}
+
+.hoverme-container:hover .hoverme-1 {
+    bottom: 0;
+    right: 0;
+    color: #fff;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.200);
+    background-color: #8A42A8;
+}
+
+.hoverme-container:hover .hoverme-2 {
+    top: 0;
+    left: 0;
+    background-color: #FFf;
+    box-shadow: 0px 0px 0px;
+}
+
+.hoverme-1 {
+    display: grid;
+    place-content: center;
+    text-transform: uppercase;
+    position: absolute;
+    font-size: 28px;
+    width: 220px;
+    right: 15px;
+    bottom: 15px;
+    height: 80px;
+    z-index: 100;
+    background-color: #FFf;
+    transition: color .4s, right .4s, bottom .4s, background-color .4s, box-shadow .4s;
+}
+
+.hoverme-2 {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 220px;
+    height: 80px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.200);
+    background-color: #8A42A8;
+    transition: left .4s, top .4s, background-color .4s, box-shadow .4s;
+}

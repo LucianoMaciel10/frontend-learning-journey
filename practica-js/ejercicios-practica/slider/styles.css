@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+    text-transform: capitalize;
+}
+
+html, body {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    place-content: center;
+}
+
+.slider-container {
+    position: relative;
+    width: 600px;
+    height: 450px;
+    margin-bottom: 20px;
+    border: 4px solid rgb(92, 151, 240);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.prev, .next {
+    text-transform: capitalize;
+    font-size: 30px;
+    border: none;
+    background-color: transparent;
+    color: #7d7d7d;
+}
+
+.prev {
+    visibility: hidden;
+}
+
+.slide {
+    display: grid;
+    height: 100%;
+    place-content: center;
+    width: 100%;
+    background-color: rgb(148, 178, 213);
+}
+
+.slide h1 {
+    color: #fff;
+    font-size: 60px;
+}
+
+.person-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.slide-1 {
+    background: url('https://github.com/john-smilga/javascript-basic-projects/blob/master/15-slider/setup/img-1.jpeg?raw=true');
+}
+
+.slide-4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.movement-container {
+    position: absolute;
+    width: 400%;
+    height: 100%;
+    display: flex;
+    transition: left .3s;
+}
+
+.first-item {
+    left: 0;
+}
+
+.second-item {
+    left: -100%;
+}
+
+.third-item {
+    left: -200%;
+}
+
+.fourth-item {
+    left: -300%;
+}

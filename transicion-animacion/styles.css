@@ -1,0 +1,159 @@
+body {
+    background-color: #222;
+    margin: 0;
+}
+
+.container-button {
+    width: 100vw;
+    height: 30vh;
+    display: flex;
+    filter: drop-shadow(0 0 5px) drop-shadow(0 0 5px) drop-shadow(0 0 5px);   
+}
+
+.button {
+    margin: auto;
+    font-size: 10px;
+    padding: 12px 30px;
+    border-radius: 8px;
+    background-color: #3a3939;
+    border: none;
+    color: rgba(136, 136, 136, 0.329);
+    letter-spacing: 5px;
+    position: relative;
+    overflow:hidden;
+}
+
+.button::before {
+    content: '';
+    width: 5%;
+    height: 100%;
+    background-color: rgb(68, 255, 0);
+    position:absolute;    
+    top: 0;
+    left: -20px;
+    z-index: -1;
+    box-shadow: 0 0 8px rgb(68, 255, 0);
+}
+
+.button:hover {
+    background-color: rgba(19, 243, 7, 0.393);
+    box-shadow: 0 0 50px rgba(19, 243, 7, 0.455);
+    color: white;
+    text-shadow: 0 0 5px rgba(19, 243, 7, 0.455);
+    animation: parpadeo 1.5s infinite alternate backwards;
+}
+
+.button:active {
+    background-color: rgba(71, 135, 69, 0.426);
+    font-size: 8px;
+    animation: none;
+}
+
+.button:hover::before {
+    transition: left 0.4s 0.5s ease-out;
+    left: 105%;
+}
+
+.button:active::before {
+    transition:none
+}
+
+.button-red:hover {
+    background-color: rgba(243, 7, 7, 0.575);
+    box-shadow: 0 0 50px rgba(243, 7, 7, 0.455);
+    text-shadow: 0 0 5px rgb(243, 7, 7);
+    animation: parpadeo-red 1.5s infinite alternate backwards;
+}
+
+.button-red:active {
+    background-color: rgba(135, 69, 69, 0.624);
+    animation: none;
+}
+
+.button-red::before {
+    background-color: red;
+    box-shadow: 0 0 8px rgb(255, 0, 0);
+}
+
+.button-blue::before {
+    background-color: rgb(30, 0, 255);
+    box-shadow: 0 0 8px rgb(47, 0, 255);
+}
+
+.button-blue:hover {
+    background-color: rgba(34, 20, 232, 0.684);
+    box-shadow: 0 0 50px rgb(23, 7, 243);
+    text-shadow: 0 0 5px rgb(17, 0, 255);
+    animation: parpadeo-blue 1.5s infinite alternate backwards;
+}
+
+.button-blue:active {
+    background-color: rgba(45, 31, 144, 0.804);
+    animation: none;
+}
+
+@keyframes parpadeo {
+    25% {
+        background-color: rgba(0, 205, 0, 0.508);
+        box-shadow: 0 0 50px rgba(0, 205, 4, 0.508);
+    }
+
+    50% {
+        background-color: rgba(6, 205, 6, 0.755);
+        box-shadow: 0 0 50px rgba(0, 255, 0, 0.755);
+    }
+
+    75% {
+        background-color: rgba(0, 205, 0, 0.519);
+        box-shadow: 0 0 50px rgba(0, 205, 0, 0.519);
+    }
+
+    100% {
+        background-color: rgba(0, 205, 0, 0.707);
+        box-shadow: 0 0 50px rgba(0, 205, 0, 0.707);
+    }
+}
+
+@keyframes parpadeo-red {
+    25% {
+        background-color: rgba(255, 0, 0, 0.508);
+        box-shadow: 0 0 50px rgba(243, 7, 7, 0.508);
+    }
+
+    50% {
+        background-color: rgba(255, 0, 0, 0.755);
+        box-shadow: 0 0 50px rgba(243, 7, 7, 0.755);
+    }
+
+    75% {
+        background-color: rgba(255, 0, 0, 0.519);
+        box-shadow: 0 0 50px rgba(243, 7, 7, 0.519);
+    }
+
+    100% {
+        background-color: rgba(255, 0, 0, 0.707);
+        box-shadow: 0 0 50px rgba(243, 7, 7, 0.707);
+    }
+}
+
+@keyframes parpadeo-blue {
+    25% {
+        background-color: rgba(40, 0, 255, 0.508);
+        box-shadow: 0 0 50px rgba(34, 0, 255, 0.508);
+    }
+
+    50% {
+        background-color: rgba(13, 0, 255, 0.755);
+        box-shadow: 0 0 50px rgba(40, 7, 255, 0.755);
+    }
+
+    75% {
+        background-color: rgba(40, 0, 255, 0.519);
+        box-shadow: 0 0 50px rgba(40, 7, 255, 0.519);
+    }
+
+    100% {
+        background-color: rgba(0, 0, 255, 0.707);
+        box-shadow: 0 0 50px rgba(10, 7, 255, 0.707);
+    }
+}
